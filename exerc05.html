@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title> V </title>
+    <style>
+        body {
+            background: linear-gradient(120deg, #4e342e 0%, #a1887f 100%);
+            font-family: 'Segoe UI', Arial, Helvetica, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #f5f5f5;
+        }
+        .curriculo-container {
+            max-width: 800px;
+            margin: 40px auto;
+            background: #6d4c41;
+            border-radius: 18px;
+            box-shadow: 0 2px 24px #3e2723cc;
+            padding: 40px 36px;
+        }
+        .topo-curriculo {
+            display: flex;
+            align-items: center;
+            border-bottom: 2px solid #a1887f;
+            padding-bottom: 24px;
+            margin-bottom: 32px;
+        }
+        .foto-perfil {
+            width: 130px;
+            height: 130px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 3px solid #a1887f;
+            box-shadow: 0 2px 12px #a1887f44;
+            margin-right: 32px;
+            background: #4e342e;
+        }
+        .dados-nome {
+            flex: 1;
+        }
+        h1 {
+            font-size: 2.5rem;
+            color: #a1887f;
+            margin: 0 0 8px 0;
+            letter-spacing: 2px;
+        }
+        h2 {
+            color: #a1887f;
+            margin-bottom: 10px;
+            font-size: 1.3rem;
+            border-left: 4px solid #a1887f;
+            padding-left: 10px;
+        }
+        .dados-pessoais p {
+            margin: 4px 0;
+            color: #fbe9e7;
+        }
+        .secao {
+            margin-bottom: 32px;
+        }
+        ul {
+            margin: 0;
+            padding-left: 22px;
+        }
+        li {
+            margin-bottom: 10px;
+            color: #fbe9e7;
+        }
+        .experiencia-cargo {
+            font-weight: bold;
+            color: #a1887f;
+        }
+        .experiencia-empresa {
+            font-style: italic;
+            color: #d7ccc8;
+        }
+        .experiencia-periodo {
+            color: #a1887f;
+            font-size: 0.95em;
+        }
+        .idiomas, .certificados {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 24px;
+        }
+        .idioma, .certificado {
+            background: #4e342e;
+            border-radius: 10px;
+            padding: 10px 18px;
+            color: #a1887f;
+            box-shadow: 0 2px 8px #3e2723cc;
+            margin-bottom: 8px;
+        }
+        .rodape {
+            text-align: center;
+            color: #a1887f;
+            background: linear-gradient(90deg, #4e342e 60%, #a1887f 100%);
+            padding: 16px;
+            border-radius: 14px;
+            margin-top: 30px;
+            font-size: 1.1rem;
+            box-shadow: 0 -2px 12px #3e2723cc;
+        }
+        a {
+            color: #a1887f;
+            text-decoration: underline;
+        }
+        a:hover {
+            color: #fbe9e7;
+        }
+        @media (max-width: 800px) {
+            .curriculo-container {
+                padding: 16px;
+            }
+            .topo-curriculo {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            .foto-perfil {
+                margin-right: 0;
+                margin-bottom: 18px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="curriculo-container">
+        <div class="topo-curriculo">
+            <img src="imagens/v.jpeg" alt="Foto de V (Kim Taehyung)" class="foto-perfil">
+            <div class="dados-nome">
+                <h1>KIM TAEHYUNG (V)</h1>
+                <div class="dados-pessoais">
+                    <p><strong>Nome completo:</strong> Kim Taehyung</p>
+                    <p><strong>Data de nascimento:</strong> 30 de dezembro de 1995</p>
+                    <p><strong>Nacionalidade:</strong> Sul-coreano</p>
+                    <p><strong>Email:</strong> contato@bts.com</p>
+                    <p><strong>Instagram:</strong> <a href="https://instagram.com/thv" target="_blank">@thv</a></p>
+                </div>
+            </div>
+        </div>
+        <div class="secao formacao">
+            <h2>Formação Acadêmica</h2>
+            <ul>
+                <li>
+                    <span class="experiencia-cargo">Global Cyber University</span> -
+                    <span class="experiencia-empresa">Bacharelado em Entretenimento e Mídia</span>
+                    <span class="experiencia-periodo">(2014 - 2020)</span>
+                </li>
+                <li>
+                    <span class="experiencia-cargo">Korean Arts High School</span> -
+                    <span class="experiencia-empresa">Ensino Médio</span>
+                    <span class="experiencia-periodo">(2011 - 2014)</span>
+                </li>
+            </ul>
+        </div>
+        <div class="secao experiencia">
+            <h2>Experiência Profissional</h2>
+            <div style="display: flex; flex-direction: column; gap: 32px;">
+                <!-- BTS -->
+                <div style="background: #4e342e; border-radius: 14px; padding: 18px; color: #fbe9e7; box-shadow: 0 2px 8px #3e2723cc; display: flex; align-items: center; gap: 24px;">
+                    <img src="imagens/logoBTS.jpg" alt="Logo BTS" style="width:80px; height:80px; background:#fff; border-radius:12px; object-fit:contain;">
+                    <div>
+                        <span class="experiencia-cargo">Vocalista, Dançarino e Compositor</span> -
+                        <span class="experiencia-empresa">BTS (Big Hit Music / HYBE)</span>
+                        <span class="experiencia-periodo">(2013 - Atual)</span>
+                        <p>Participação em todos os álbuns do BTS, turnês mundiais, programas de TV e eventos internacionais.</p>
+                       
+                    </div>
+                </div>
+                <!-- Solista -->
+                <div style="background: #4e342e; border-radius: 14px; padding: 18px; color: #fbe9e7; box-shadow: 0 2px 8px #3e2723cc; display: flex; align-items: center; gap: 24px;">
+                    <img src="imagens/layover.jpg" alt="V Solo" style="width:80px; height:80px; border-radius:12px; object-fit:cover;">
+                    <div>
+                        <span class="experiencia-cargo">Solista</span> -
+                        <span class="experiencia-empresa">HYBE</span>
+                        <span class="experiencia-periodo">(2023 - Atual)</span>
+                        <p>Lançamento do álbum solo "Layover" e singles como "Sweet Night" e "Christmas Tree".</p>
+                       
+                    </div>
+                </div>
+                <!-- Ator -->
+                <div style="background: #4e342e; border-radius: 14px; padding: 18px; color: #fbe9e7; box-shadow: 0 2px 8px #3e2723cc; display: flex; align-items: center; gap: 24px;">
+                    <img src="imagens/Captura de tela 2025-09-19 122011.png" alt="V Ator" style="width:80px; height:80px; border-radius:12px; object-fit:cover;">
+                    <div>
+                        <span class="experiencia-cargo">Ator</span> -
+                        <span class="experiencia-empresa">KBS2</span>
+                        <span class="experiencia-periodo">(2016)</span>
+                        <p>Participação no drama "Hwarang: The Poet Warrior Youth" como Han Sung.</p>
+                       
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="secao conteudo-solo">
+            <h2>Conteúdos Solo</h2>
+            <div style="display: flex; flex-direction: column; gap: 32px;">
+                <!-- Layover Album -->
+                <div style="background: #4e342e; border-radius: 14px; padding: 18px; color: #fbe9e7; box-shadow: 0 2px 8px #3e2723cc; display: flex; align-items: center; gap: 24px;">
+                    <img src="imagens/layover.jpg" alt="Layover Album" style="width:100px; height:100px; border-radius:12px; object-fit:cover;">
+                    <div>
+                        <span class="experiencia-cargo">Layover (Álbum Solo)</span>
+                        <span class="experiencia-periodo">(2023)</span>
+                        <p>Primeiro álbum solo de V, com faixas como "Rainy Days", "Love Me Again" e "Slow Dancing". O álbum mostra sua versatilidade vocal e estilo único.</p>
+                    </div>
+                </div>
+                <!-- Sweet Night -->
+                <div style="background: #4e342e; border-radius: 14px; padding: 18px; color: #fbe9e7; box-shadow: 0 2px 8px #3e2723cc; display: flex; align-items: center; gap: 24px;">
+                    <img src="imagens/sweetnight.jpg" alt="Sweet Night" style="width:100px; height:100px; border-radius:12px; object-fit:cover;">
+                    <div>
+                        <span class="experiencia-cargo">Sweet Night (OST)</span>
+                        <span class="experiencia-periodo">(2020)</span>
+                        <p>Faixa solo lançada como trilha sonora do drama "Itaewon Class". Reconhecida internacionalmente, alcançou o topo das paradas do iTunes em diversos países.</p>
+                    </div>
+                </div>
+                <!-- Christmas Tree -->
+                <div style="background: #4e342e; border-radius: 14px; padding: 18px; color: #fbe9e7; box-shadow: 0 2px 8px #3e2723cc; display: flex; align-items: center; gap: 24px;">
+                    <img src="imagens/christmastree.jpg" alt="Christmas Tree" style="width:100px; height:100px; border-radius:12px; object-fit:cover;">
+                    <div>
+                        <span class="experiencia-cargo">Christmas Tree (OST)</span>
+                        <span class="experiencia-periodo">(2021)</span>
+                        <p>Música solo lançada para o drama "Our Beloved Summer". Destaca-se pela melodia suave e pela voz marcante de V.</p>
+                    </div>
+                </div>
+                <!-- Scenery -->
+                <div style="background: #4e342e; border-radius: 14px; padding: 18px; color: #fbe9e7; box-shadow: 0 2px 8px #3e2723cc; display: flex; align-items: center; gap: 24px;">
+                    <img src="imagens/scenery.png" alt="Scenery" style="width:100px; height:100px; border-radius:12px; object-fit:cover;">
+                    <div>
+                        <span class="experiencia-cargo">Scenery (Single)</span>
+                        <span class="experiencia-periodo">(2019)</span>
+                        <p>Single lançado gratuitamente no SoundCloud, composto e produzido por V, mostrando seu talento artístico e sensibilidade musical.</p>
+                    </div>
+                </div>
+                <!-- Winter Bear -->
+                <div style="background: #4e342e; border-radius: 14px; padding: 18px; color: #fbe9e7; box-shadow: 0 2px 8px #3e2723cc; display: flex; align-items: center; gap: 24px;">
+                    <img src="imagens/winterbear.jpg" alt="Winter Bear" style="width:100px; height:100px; border-radius:12px; object-fit:cover;">
+                    <div>
+                        <span class="experiencia-cargo">Winter Bear (Single)</span>
+                        <span class="experiencia-periodo">(2019)</span>
+                        <p>Single em inglês lançado no YouTube e SoundCloud, escrito e produzido por V. O videoclipe foi dirigido pelo próprio artista.</p>
+                    </div>
+                </div>
+                <!-- Blue & Grey -->
+                <div style="background: #4e342e; border-radius: 14px; padding: 18px; color: #fbe9e7; box-shadow: 0 2px 8px #3e2723cc; display: flex; align-items: center; gap: 24px;">
+                    <img src="imagens/blueegrey.avif" alt="Blue & Grey" style="width:100px; height:100px; border-radius:12px; object-fit:cover;">
+                    <div>
+                        <span class="experiencia-cargo">Blue & Grey (com BTS)</span>
+                        <span class="experiencia-periodo">(2020)</span>
+                        <p>Faixa do álbum "BE" do BTS, composta por V, que aborda temas de saúde mental e emoções profundas.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="secao habilidades">
+            <h2>Habilidades Artísticas</h2>
+            <ul>
+                <li>Vocal (barítono)</li>
+                <li>Dança</li>
+                <li>Composição e produção musical</li>
+                <li>Atuação</li>
+                <li>Fotografia</li>
+                <li>Modelagem</li>
+            </ul>
+        </div>
+        <div class="secao habilidades">
+            <h2>Competências Pessoais</h2>
+            <ul>
+                <li>Criatividade</li>
+                <li>Carisma</li>
+                <li>Trabalho em equipe</li>
+                <li>Comunicação</li>
+                <li>Empatia</li>
+            </ul>
+        </div>
+        <div class="secao idiomas">
+            <h2>Idiomas</h2>
+            <div class="idiomas">
+                <div class="idioma">Coreano (Nativo)</div>
+                <div class="idioma">Inglês (Intermediário)</div>
+                <div class="idioma">Japonês (Básico)</div>
+            </div>
+        </div>
+        <div class="secao certificados">
+            <h2>Prêmios e Reconhecimentos</h2>
+            <div class="certificados">
+                <div class="certificado">Melhor OST - APAN Star Awards (2020)</div>
+                <div class="certificado">Prêmio de Popularidade - Seoul Music Awards (com BTS)</div>
+                <div class="certificado">Artista do Ano - MAMA (com BTS)</div>
+            </div>
+        </div>
+        <div class="secao objetivos">
+            <h2>Objetivo Profissional</h2>
+            <p style="color:#e0e0e0;">
+                Continuar evoluindo como artista solo e membro do BTS, explorando novas áreas da música, atuação e arte, inspirando fãs ao redor do mundo.
+            </p>
+        </div>
+    </div>
+    <footer class="rodape">
+        &copy; 2025 Kim Taehyung (V) | Simulação de Currículo
+    </footer>
+</body>
+</html>
